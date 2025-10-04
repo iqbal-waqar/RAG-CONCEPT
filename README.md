@@ -1,9 +1,4 @@
 
-
-<p align="center">
-	<img src="https://raw.githubusercontent.com/langchain-ai/langchain/main/docs/static/img/logo.png" alt="RAG Logo" width="120"/>
-</p>
-
 # 🧠 RAG Concept: Step-by-Step Guide with Code Examples
 
 
